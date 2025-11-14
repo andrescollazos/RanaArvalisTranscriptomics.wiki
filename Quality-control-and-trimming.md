@@ -78,13 +78,13 @@ In the raw dataset (Figure 4.a), adapter content remained low until approximatel
 <table>
 <tr>
   <td align="center">
-    <img src="https://github.com/andrescollazos/RanaArvalisTranscriptomics/blob/main/docs/figures/01_preprocessing/adapter_content_1.png?raw=true" width="95%" height="280px"/>
+    <img src="https://github.com/andrescollazos/RanaArvalisTranscriptomics/blob/main/docs/figures/01_preprocessing/adapter_content_n_1.png?raw=true" width="95%" height="280px"/>
     <div>Figure 4.a. Adapter content profile for the raw reads. Adapter sequences increase sharply beyond 100 bp, indicating short insert fragments.</div>
   </td>
 </tr>
 <tr>
   <td align="center">
-    <img src="https://github.com/andrescollazos/RanaArvalisTranscriptomics/blob/main/docs/figures/01_preprocessing/adapter_content_2.png?raw=true" width="95%" height="280px"/>
+    <img src="https://github.com/andrescollazos/RanaArvalisTranscriptomics/blob/main/docs/figures/01_preprocessing/adapter_content_n_2.png?raw=true" width="95%" height="280px"/>
     <div>Figure 4.b. Adapter content profile for the trimmed reads. Adapter sequences are fully removed after trimming, remaining below 0.1% across the read length.</div>
   </td>
 </tr>
