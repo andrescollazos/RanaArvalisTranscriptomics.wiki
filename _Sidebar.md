@@ -4,5 +4,6 @@
 
 Results
 * [Quality control and trimming](Quality-control-and-trimming)
+* [Assembly evaluation](Assembly-evaluation)
 
 [References](References)
